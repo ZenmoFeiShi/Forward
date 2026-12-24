@@ -1,28 +1,28 @@
-WidgetMetadata = {
+var WidgetMetadata = {
   id: "https://t.me/Nzmgs?rev=20260726b",
   title: "聚合实时榜单",
-  description: "聚合各平台实时榜单数据",
+  description: "Rex 实时榜单，原榜之后可继续浏览 TMDB 同类推荐",
   author: "TG@ZenMoFiShi",
   site: "https://t.me/Nzmgs",
-  version: "1.4.4",
+  version: "1.5.0",
   requiredVersion: "0.0.1",
   modules: [
-    { title: "Netflix新片榜", description: "实时获取 Netflix 新片榜真实内容", requiresWebView: false, functionName: "getNetflixNew", cacheDuration: 120, params: [] },
-    { title: "Disney+新片榜", description: "实时获取 Disney+ 新片榜真实内容", requiresWebView: false, functionName: "getDisneyNew", cacheDuration: 120, params: [] },
-    { title: "Apple TV+新片榜", description: "实时获取 Apple TV+ 新片榜真实内容", requiresWebView: false, functionName: "getAppleTvNew", cacheDuration: 120, params: [] },
-    { title: "HBOmax新片榜", description: "实时获取 HBOmax 新片榜真实内容", requiresWebView: false, functionName: "getHboNew", cacheDuration: 120, params: [] },
-    { title: "prime video新片榜", description: "实时获取 prime video 新片榜真实内容", requiresWebView: false, functionName: "getPrimeVideoNew", cacheDuration: 120, params: [] },
-    { title: "本周国剧排行榜", description: "实时获取本周国剧排行榜真实内容", requiresWebView: false, functionName: "getWeeklyDomesticDrama", cacheDuration: 120, params: [] },
-    { title: "本周美剧排行榜", description: "实时获取本周美剧排行榜真实内容", requiresWebView: false, functionName: "getWeeklyUSDrama", cacheDuration: 120, params: [] },
-    { title: "本周动漫排行榜", description: "实时获取本周动漫排行榜真实内容", requiresWebView: false, functionName: "getWeeklyAnime", cacheDuration: 120, params: [] },
-    { title: "本周电影排行榜", description: "实时获取本周电影排行榜真实内容", requiresWebView: false, functionName: "getWeeklyMovie", cacheDuration: 120, params: [] },
-    { title: "本周韩剧排行榜", description: "实时获取本周韩剧排行榜真实内容", requiresWebView: false, functionName: "getWeeklyKDrama", cacheDuration: 120, params: [] },
-    { title: "本周英剧排行榜", description: "实时获取本周英剧排行榜真实内容", requiresWebView: false, functionName: "getWeeklyUKDrama", cacheDuration: 120, params: [] },
-    { title: "本周日剧排行榜", description: "实时获取本周日剧排行榜真实内容", requiresWebView: false, functionName: "getWeeklyJDrama", cacheDuration: 120, params: [] },
-    { title: "本周泰剧排行榜", description: "实时获取本周泰剧排行榜真实内容", requiresWebView: false, functionName: "getWeeklyThaiDrama", cacheDuration: 120, params: [] },
-    { title: "本周综艺排行榜", description: "实时获取本周综艺排行榜真实内容", requiresWebView: false, functionName: "getWeeklyVariety", cacheDuration: 120, params: [] },
-    { title: "本周纪录片排行榜", description: "实时获取本周纪录片排行榜真实内容", requiresWebView: false, functionName: "getWeeklyDocumentary", cacheDuration: 120, params: [] },
-    { id: "loadResource", title: "瓜子影视播放源", description: "返回瓜子影视播放源", functionName: "loadResource", type: "stream", cacheDuration: 0, params: [] }
+    { id: "66c622dcedc8fc45e9e9135ea4ac2c23", title: "Netflix新片榜", functionName: "getNetflixNew", cacheDuration: 120, params: [{ name: "page", title: "页码", type: "page" }] },
+    { id: "a3ae172612b9654a3a712477a92dabd4", title: "Disney+新片榜", functionName: "getDisneyNew", cacheDuration: 120, params: [{ name: "page", title: "页码", type: "page" }] },
+    { id: "28a2fc3559278d63c04159fbc5a5795a", title: "Apple TV+新片榜", functionName: "getAppleTvNew", cacheDuration: 120, params: [{ name: "page", title: "页码", type: "page" }] },
+    { id: "bc148b12fb3165a3786a3dc0a99f0a7f", title: "HBOmax新片榜", functionName: "getHboNew", cacheDuration: 120, params: [{ name: "page", title: "页码", type: "page" }] },
+    { id: "5905bd308ec3cb3e934be3c77ff37fbe", title: "prime video新片榜", functionName: "getPrimeVideoNew", cacheDuration: 120, params: [{ name: "page", title: "页码", type: "page" }] },
+    { id: "d9de4e0f8c339ae7afea862e0de7a065", title: "本周国剧排行榜", functionName: "getWeeklyDomesticDrama", cacheDuration: 120, params: [{ name: "page", title: "页码", type: "page" }] },
+    { id: "66388cbdf9752be6c0364bbeceed0b76", title: "本周美剧排行榜", functionName: "getWeeklyUSDrama", cacheDuration: 120, params: [{ name: "page", title: "页码", type: "page" }] },
+    { id: "7b5c2fc563b3a1ff3fe789466d6103bc", title: "本周动漫排行榜", functionName: "getWeeklyAnime", cacheDuration: 120, params: [{ name: "page", title: "页码", type: "page" }] },
+    { id: "899fe145e105967dd48f18f31cb5929f", title: "本周电影排行榜", functionName: "getWeeklyMovie", cacheDuration: 120, params: [{ name: "page", title: "页码", type: "page" }] },
+    { id: "a6c140d5925176576e1222b0bd26d329", title: "本周韩剧排行榜", functionName: "getWeeklyKDrama", cacheDuration: 120, params: [{ name: "page", title: "页码", type: "page" }] },
+    { id: "a8e86f172ca0a6679814334b952a619e", title: "本周英剧排行榜", functionName: "getWeeklyUKDrama", cacheDuration: 120, params: [{ name: "page", title: "页码", type: "page" }] },
+    { id: "6d49f5f43eaabd32ab0fa3d7fdcbaac8", title: "本周日剧排行榜", functionName: "getWeeklyJDrama", cacheDuration: 120, params: [{ name: "page", title: "页码", type: "page" }] },
+    { id: "e81188f43dd861adf711e62e95758579", title: "本周泰剧排行榜", functionName: "getWeeklyThaiDrama", cacheDuration: 120, params: [{ name: "page", title: "页码", type: "page" }] },
+    { id: "25ab4a68178e3073eed98a6d57a037c1", title: "本周综艺排行榜", functionName: "getWeeklyVariety", cacheDuration: 120, params: [{ name: "page", title: "页码", type: "page" }] },
+    { id: "2cefe75edb67934275530d12898e9d2c", title: "本周纪录片排行榜", functionName: "getWeeklyDocumentary", cacheDuration: 120, params: [{ name: "page", title: "页码", type: "page" }] },
+    { id: "loadResource", title: "瓜子影视播放源", functionName: "loadResource", type: "stream", cacheDuration: 0, params: [] }
   ]
 };
 
@@ -894,27 +894,190 @@ async function mapRankItems(data) {
   return out;
 }
 
-async function getRankByCateId(cateId, expectedTitle) {
-  const data = await privatePost("/App/NewDiscover/getList", { cateId, page: 1, pageSize: 10 });
-  if (data.name !== expectedTitle) throw new Error(`标题与接口内容不一致：期望 ${expectedTitle}，实际 ${data.name}`);
-  return await mapRankItems(data);
+const RANK_BATCH = 20;
+const RANK_DAY = 86400000;
+
+function rankSources(cateId) {
+  const provider = { 2: 8, 3: 337, 4: 1899, 5: 350, 6: 9 }[cateId];
+  const country = { 15: "CN", 8: "US", 9: "GB", 10: "KR", 11: "JP", 149: "TH" }[cateId];
+  if (provider) {
+    const filters = { with_watch_providers: String(provider), watch_region: "US", with_watch_monetization_types: "flatrate" };
+    return { tv: filters, movie: filters };
+  }
+  if (country) return { tv: { with_origin_country: country, without_genres: "16,99,10762,10763,10764,10767" } };
+  if (cateId === 12) return { tv: { with_genres: "16" } };
+  if (cateId === 148) return { movie: {} };
+  if (cateId === 171) return { tv: { with_genres: "10764|10767" } };
+  if (cateId === 172) return { tv: { with_genres: "99" }, movie: { with_genres: "99" } };
+  throw new Error("未知榜单：" + cateId);
 }
 
-async function getNetflixNew() { return getRankByCateId(2, "Netflix新片榜"); }
-async function getDisneyNew() { return getRankByCateId(3, "Disney+新片榜"); }
-async function getAppleTvNew() { return getRankByCateId(5, "Apple TV+新片榜"); }
-async function getHboNew() { return getRankByCateId(4, "HBOmax新片榜"); }
-async function getPrimeVideoNew() { return getRankByCateId(6, "prime video新片榜"); }
-async function getWeeklyDomesticDrama() { return getRankByCateId(15, "本周国剧排行榜"); }
-async function getWeeklyUSDrama() { return getRankByCateId(8, "本周美剧排行榜"); }
-async function getWeeklyAnime() { return getRankByCateId(12, "本周动漫排行榜"); }
-async function getWeeklyMovie() { return getRankByCateId(148, "本周电影排行榜"); }
-async function getWeeklyKDrama() { return getRankByCateId(10, "本周韩剧排行榜"); }
-async function getWeeklyUKDrama() { return getRankByCateId(9, "本周英剧排行榜"); }
-async function getWeeklyJDrama() { return getRankByCateId(11, "本周日剧排行榜"); }
-async function getWeeklyThaiDrama() { return getRankByCateId(149, "本周泰剧排行榜"); }
-async function getWeeklyVariety() { return getRankByCateId(171, "本周综艺排行榜"); }
-async function getWeeklyDocumentary() { return getRankByCateId(172, "本周纪录片排行榜"); }
+function rankDate(day) {
+  return new Date(day * RANK_DAY).toISOString().slice(0, 10);
+}
+
+function rankWindow(cateId, end, first) {
+  const days = cateId === 148 ? 28 : (first ? 90 : 365);
+  return { start: end - days + 1, end, page: 1 };
+}
+
+async function discoverRank(cateId, type, filters, cursor) {
+  let { start, end, page } = cursor;
+  const field = type === "tv" ? "first_air_date" : "primary_release_date";
+  for (;;) {
+    const params = Object.assign({ language: "zh-CN", sort_by: "popularity.desc", include_adult: false, page }, filters);
+    params[field + ".lte"] = rankDate(end);
+    if (start != null) params[field + ".gte"] = rankDate(start);
+    const data = await Widget.tmdb.get("discover/" + type, { params });
+    if (!data || !Array.isArray(data.results) || (data.page && Number(data.page) !== page)) throw new Error("TMDB 推荐页异常");
+    const pages = Number(data.total_pages);
+    if (page === 1 && pages > 500 && start !== end) {
+      start = start == null ? end - 364 : Math.ceil((start + end) / 2);
+      continue;
+    }
+    if (page === 1 && !data.results.length && start != null) {
+      end = start - 1;
+      start = null;
+      continue;
+    }
+    const more = data.results.length > 0 && (Number.isFinite(pages) ? page < pages : data.results.length >= RANK_BATCH);
+    const next = more ? { start, end, page: page + 1 } : start == null ? null : rankWindow(cateId, start - 1, false);
+    return { type, next, rows: data.results };
+  }
+}
+
+function rankIdentity(type, id) {
+  return type === "movie" ? -Number(id) : Number(id);
+}
+
+function rankName(type, title, date) {
+  const text = stripQualityTag(String(title || "").trim());
+  const year = type === "movie" && date !== "1970-01-01" ? String(date || "").slice(0, 4) : "";
+  return type + ":" + normalizeTitle(type === "tv" ? stripCardSeason(text) : text) + ":" + year;
+}
+
+function rankSuggestion(row, type, seen, ranked) {
+  if (!row || !Number.isSafeInteger(Number(row.id)) || Number(row.id) <= 0) return null;
+  const id = Number(row.id);
+  const key = rankIdentity(type, id);
+  const title = String(row.title || row.name || row.original_title || row.original_name || "").trim();
+  const releaseDate = row.first_air_date || row.release_date || "";
+  if (!title || seen.has(key) || ranked.has(rankName(type, title, releaseDate))) return null;
+  if (type === "movie" && ranked.has(rankName(type, title, ""))) return null;
+  seen.add(key);
+  return {
+    type: "tmdb", mediaType: type, id, title, releaseDate,
+    subtitle: "同类推荐 · TMDB", posterPath: row.poster_path || row.backdrop_path || "", backdropPath: row.backdrop_path || "",
+    description: row.overview || "", rating: Number(row.vote_average) || 0
+  };
+}
+
+async function readRankBatch(cateId, expectedTitle, page) {
+  const data = await privatePost("/App/NewDiscover/getList", { cateId, page, pageSize: RANK_BATCH });
+  if (!data || data.name !== expectedTitle || !Array.isArray(data.list)) throw new Error("榜单内容不匹配：" + expectedTitle);
+  if (data.page != null && Number(data.page) !== page) throw new Error("榜单页码不匹配");
+  const width = Number(data.page_size) || RANK_BATCH;
+  const more = data.list.length > 0 && (data.total != null ? (page - 1) * width + data.list.length < Number(data.total) : data.list.length >= width);
+  const rows = data.list.filter(item => item && item.title);
+  const cards = [];
+  for (let i = 0; i < rows.length; i += 4) {
+    const group = await Promise.all(rows.slice(i, i + 4).map(item => mapRankItems({ list: [item] })));
+    for (const batch of group) cards.push(...batch);
+  }
+  return { cards, next: more ? page + 1 : 0 };
+}
+
+async function takeRankPage(cateId, title, sources, cursor, seen, ranked, first) {
+  const cards = [];
+  if (cursor.rank) {
+    try {
+      const part = await readRankBatch(cateId, title, cursor.rank);
+      cursor.rank = part.next;
+      for (const item of part.cards) {
+        ranked.add(rankName(item.mediaType, item.title, item.releaseDate));
+        if (item.type === "tmdb") seen.add(rankIdentity(item.mediaType, item.id));
+        cards.push(item);
+      }
+    } catch (e) {
+      if (!first) throw e;
+      console.log("[Rex] " + title + "原榜暂不可用，改用同类推荐");
+      cursor.rank = 0;
+    }
+    if (cursor.rank || cards.length >= RANK_BATCH) return cards;
+  }
+  const visited = new Set();
+  for (;;) {
+    const types = Object.keys(sources).filter(type => cursor[type]);
+    if (!types.length) return cards;
+    const parts = await Promise.all(types.map(async type => {
+      try { return await discoverRank(cateId, type, sources[type], cursor[type]); }
+      catch (e) { console.log("[Rex] " + title + "的 " + type + " 推荐暂不可用"); return null; }
+    }));
+    const ready = parts.filter(Boolean);
+    for (const part of ready) {
+      const fingerprint = part.type + ":" + part.rows.map(row => row && row.id).join(",");
+      cursor[part.type] = visited.has(fingerprint) ? null : part.next;
+      visited.add(fingerprint);
+    }
+    const count = Math.max(0, ...ready.map(part => part.rows.length));
+    for (let i = 0; i < count; i++) {
+      for (const part of ready) {
+        const item = rankSuggestion(part.rows[i], part.type, seen, ranked);
+        if (item) cards.push(item);
+      }
+    }
+    if (ready.length !== parts.length) {
+      if (cards.length) return cards;
+      throw new Error(title + "推荐暂时加载失败，请重试");
+    }
+    if (cards.length && (!first || cards.length >= RANK_BATCH)) return cards;
+  }
+}
+
+async function getRankByCateId(cateId, expectedTitle, params) {
+  const input = Number(params && params.page);
+  const page = Number.isSafeInteger(input) && input > 0 ? input : 1;
+  const key = "gxf.rex.rank.v1." + cateId;
+  const sources = rankSources(cateId);
+  let state = page > 1 ? parseJSON(storageGet(key), null) : null;
+  if (!state || !Array.isArray(state.pages) || !state.pages.length) {
+    const today = Math.floor((Date.now() + 8 * 3600000) / RANK_DAY);
+    const start = { rank: 1, ids: 0, names: 0 };
+    for (const type of Object.keys(sources)) start[type] = rankWindow(cateId, today, true);
+    state = { pages: [start], ids: [], names: [] };
+  }
+  const from = Math.min(page, state.pages.length);
+  const cursor = Object.assign({}, state.pages[from - 1]);
+  const seen = new Set(state.ids.slice(0, cursor.ids));
+  const ranked = new Set(state.names.slice(0, cursor.names));
+  state.pages.length = from;
+  let cards;
+  for (let n = from; n <= page; n++) {
+    cards = await takeRankPage(cateId, expectedTitle, sources, cursor, seen, ranked, n === 1);
+    if (!cards.length) break;
+    state.pages.push(Object.assign({}, cursor, { ids: seen.size, names: ranked.size }));
+  }
+  state.ids = Array.from(seen);
+  state.names = Array.from(ranked);
+  storageSet(key, JSON.stringify(state));
+  return cards;
+}
+
+async function getNetflixNew(params) { return getRankByCateId(2, "Netflix新片榜", params); }
+async function getDisneyNew(params) { return getRankByCateId(3, "Disney+新片榜", params); }
+async function getAppleTvNew(params) { return getRankByCateId(5, "Apple TV+新片榜", params); }
+async function getHboNew(params) { return getRankByCateId(4, "HBOmax新片榜", params); }
+async function getPrimeVideoNew(params) { return getRankByCateId(6, "prime video新片榜", params); }
+async function getWeeklyDomesticDrama(params) { return getRankByCateId(15, "本周国剧排行榜", params); }
+async function getWeeklyUSDrama(params) { return getRankByCateId(8, "本周美剧排行榜", params); }
+async function getWeeklyAnime(params) { return getRankByCateId(12, "本周动漫排行榜", params); }
+async function getWeeklyMovie(params) { return getRankByCateId(148, "本周电影排行榜", params); }
+async function getWeeklyKDrama(params) { return getRankByCateId(10, "本周韩剧排行榜", params); }
+async function getWeeklyUKDrama(params) { return getRankByCateId(9, "本周英剧排行榜", params); }
+async function getWeeklyJDrama(params) { return getRankByCateId(11, "本周日剧排行榜", params); }
+async function getWeeklyThaiDrama(params) { return getRankByCateId(149, "本周泰剧排行榜", params); }
+async function getWeeklyVariety(params) { return getRankByCateId(171, "本周综艺排行榜", params); }
+async function getWeeklyDocumentary(params) { return getRankByCateId(172, "本周纪录片排行榜", params); }
 
 function cleanText(text) {
   return String(text || "")
